@@ -124,7 +124,10 @@ nav {
 }
 .box img{
     width: 347px;
+    height: 220px;
     object-fit: cover;
+    border-radius: 8px;
+
 }
 
 .box-container {
@@ -136,6 +139,9 @@ nav {
 
 /* secure section css  */
 
+.secure-container{
+    padding-bottom: 60px;
+}
 .secure-container h2{
  text-align: center;
  padding: 10px 0;
@@ -234,6 +240,81 @@ color: #60A5FA;
 
 .Pro-card button:hover{
     background-color: #b0e0ee00;
+}
+
+/* FAQ section css  */
+
+.faq-section{
+    padding:100px 8%;
+    background:#305fcc;
+}
+
+.faq-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#94a3b8;
+    font-size:18px;
+    line-height:1.7;
+}
+
+.faq-list details{
+    background:#1e293b;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;
+    margin-bottom:20px;
+    overflow:hidden;
+    transition:.3s ease;
+}
+
+.faq-list details:hover{
+    border-color:#3b82f6;
+    transform:translateY(-3px);
+}
+
+.faq-list summary{
+    list-style:none;
+    cursor:pointer;
+    padding:22px 28px;
+    font-size:19px;
+    font-weight:600;
+    color:#fff;
+    position:relative;
+}
+
+.faq-list summary::-webkit-details-marker{
+    display:none;
+}
+
+.faq-list summary::after{
+    content:"+";
+    position:absolute;
+    right:25px;
+    font-size:28px;
+    transition:.3s;
+}
+
+.faq-list details[open] summary::after{
+    content:"−";
+}
+
+.faq-list details p{
+    padding:0 28px 24px;
+    color:#cbd5e1;
+    line-height:1.8;
 }
 
 /* footer section css  */
